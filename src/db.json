@@ -1,0 +1,148 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introduction to React",
+      "body": "React is a JavaScript library for building user interfaces."
+    },
+    {
+      "id": 2,
+      "title": "Understanding Components",
+      "body": "Components are reusable building blocks in React applications."
+    },
+    {
+      "id": 3,
+      "title": "JSX Basics",
+      "body": "JSX allows you to write HTML-like syntax inside JavaScript."
+    },
+    {
+      "id": 4,
+      "title": "Props in React",
+      "body": "Props are used to pass data from parent to child components."
+    },
+    {
+      "id": 5,
+      "title": "State Management",
+      "body": "State allows components to manage dynamic data."
+    },
+    {
+      "id": 6,
+      "title": "React Hooks",
+      "body": "Hooks let you use state and lifecycle features in functional components."
+    },
+    {
+      "id": 7,
+      "title": "useState Hook",
+      "body": "The useState hook helps manage state inside functional components."
+    },
+    {
+      "id": 8,
+      "title": "useEffect Hook",
+      "body": "The useEffect hook performs side effects like API calls."
+    },
+    {
+      "id": 9,
+      "title": "Conditional Rendering",
+      "body": "React allows rendering UI conditionally based on state."
+    },
+    {
+      "id": 10,
+      "title": "React Router",
+      "body": "React Router enables navigation between different pages."
+    },
+    {
+      "id": 11,
+      "title": "Redux Toolkit",
+      "body": "Redux Toolkit simplifies state management in React applications."
+    },
+    {
+      "id": 12,
+      "title": "Context API",
+      "body": "Context API helps avoid prop drilling by sharing data globally."
+    },
+    {
+      "id": 13,
+      "title": "Forms in React",
+      "body": "Controlled components make handling forms easier."
+    },
+    {
+      "id": 14,
+      "title": "Axios API Calls",
+      "body": "Axios is a popular library for making HTTP requests."
+    },
+    {
+      "id": 15,
+      "title": "Deploying React App",
+      "body": "React applications can be deployed using Vercel or Netlify."
+    }
+  ],
+
+  "users": [
+    { "id": 1, "name": "Alice Johnson", "email": "alice1@example.com" },
+    { "id": 2, "name": "Bob Smith", "email": "bob2@example.com" },
+    { "id": 3, "name": "Charlie Brown", "email": "charlie3@example.com" },
+    { "id": 4, "name": "David Wilson", "email": "david4@example.com" },
+    { "id": 5, "name": "Emma Davis", "email": "emma5@example.com" },
+    { "id": 6, "name": "Frank Miller", "email": "frank6@example.com" },
+    { "id": 7, "name": "Grace Taylor", "email": "grace7@example.com" },
+    { "id": 8, "name": "Henry Moore", "email": "henry8@example.com" },
+    { "id": 9, "name": "Isabella Thomas", "email": "isabella9@example.com" },
+    { "id": 10, "name": "Jack Anderson", "email": "jack10@example.com" },
+
+    { "id": 11, "name": "Liam Harris", "email": "liam11@example.com" },
+    { "id": 12, "name": "Mia Martin", "email": "mia12@example.com" },
+    { "id": 13, "name": "Noah Thompson", "email": "noah13@example.com" },
+    { "id": 14, "name": "Olivia Garcia", "email": "olivia14@example.com" },
+    { "id": 15, "name": "Sophia Martinez", "email": "sophia15@example.com" },
+    { "id": 16, "name": "James Lee", "email": "james16@example.com" },
+    { "id": 17, "name": "Ava Robinson", "email": "ava17@example.com" },
+    { "id": 18, "name": "William Clark", "email": "william18@example.com" },
+    { "id": 19, "name": "Emily Rodriguez", "email": "emily19@example.com" },
+    { "id": 20, "name": "Benjamin Lewis", "email": "benjamin20@example.com" },
+
+    {
+      "id": 21,
+      "name": "Charlotte Walker",
+      "email": "charlotte21@example.com"
+    },
+    { "id": 22, "name": "Daniel Hall", "email": "daniel22@example.com" },
+    { "id": 23, "name": "Amelia Allen", "email": "amelia23@example.com" },
+    { "id": 24, "name": "Matthew Young", "email": "matthew24@example.com" },
+    { "id": 25, "name": "Harper King", "email": "harper25@example.com" },
+    { "id": 26, "name": "Ethan Wright", "email": "ethan26@example.com" },
+    { "id": 27, "name": "Abigail Scott", "email": "abigail27@example.com" },
+    { "id": 28, "name": "Alexander Green", "email": "alexander28@example.com" },
+    { "id": 29, "name": "Elizabeth Adams", "email": "elizabeth29@example.com" },
+    { "id": 30, "name": "Michael Baker", "email": "michael30@example.com" },
+
+    { "id": 31, "name": "Evelyn Nelson", "email": "evelyn31@example.com" },
+    {
+      "id": 32,
+      "name": "Sebastian Carter",
+      "email": "sebastian32@example.com"
+    },
+    { "id": 33, "name": "Chloe Mitchell", "email": "chloe33@example.com" },
+    { "id": 34, "name": "David Perez", "email": "david34@example.com" },
+    { "id": 35, "name": "Victoria Roberts", "email": "victoria35@example.com" },
+    { "id": 36, "name": "Andrew Turner", "email": "andrew36@example.com" },
+    { "id": 37, "name": "Sofia Phillips", "email": "sofia37@example.com" },
+    { "id": 38, "name": "Joseph Campbell", "email": "joseph38@example.com" },
+    { "id": 39, "name": "Grace Parker", "email": "grace39@example.com" },
+    { "id": 40, "name": "Samuel Evans", "email": "samuel40@example.com" },
+
+    { "id": 41, "name": "Hannah Edwards", "email": "hannah41@example.com" },
+    {
+      "id": 42,
+      "name": "Christopher Collins",
+      "email": "christopher42@example.com"
+    },
+    { "id": 43, "name": "Natalie Stewart", "email": "natalie43@example.com" },
+    { "id": 44, "name": "Dylan Sanchez", "email": "dylan44@example.com" },
+    { "id": 45, "name": "Aria Morris", "email": "aria45@example.com" },
+    { "id": 46, "name": "Logan Rogers", "email": "logan46@example.com" },
+    { "id": 47, "name": "Lily Reed", "email": "lily47@example.com" },
+    { "id": 48, "name": "Jayden Cook", "email": "jayden48@example.com" },
+    { "id": 49, "name": "Zoey Morgan", "email": "zoey49@example.com" },
+    { "id": 50, "name": "Ryan Bell", "email": "ryan50@example.com" }
+  ]
+}
